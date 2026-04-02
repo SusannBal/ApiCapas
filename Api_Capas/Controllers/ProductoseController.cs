@@ -10,6 +10,7 @@ namespace Api_Capas.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
+    [Authorize]
     public class ProductoseController : ControllerBase
     {
         private readonly ProductoService _service;
